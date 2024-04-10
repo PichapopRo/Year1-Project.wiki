@@ -1,3 +1,3 @@
-At this moment, I still waiting for project proposal approval.
+At this moment, the project topic is not stable.
 
 Weekly Plan Coming Soon...
