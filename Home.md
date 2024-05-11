@@ -1,3 +1,4 @@
-At this moment, the project topic is not stable.
+# PC Part Picker
 
-Weekly Plan Coming Soon...
+This project aims to assist users in finding the best computer parts for their PC within their assigned budget. 
+The program will provide an informative graph to compare each selected part, aiding users in deciding which component best suits their needs. Building a computer can be confusing, especially for those lacking expertise in the field.
